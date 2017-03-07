@@ -74,7 +74,7 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
 
 ## Example
 
-## Workload description - JSON file
+### Workload description - JSON file
 
 The pipeline is specified through a json file that contains a matrix in which the item (i,j) describes the number of Gromacs simulation at the jth stage of the ith pipeline. 
 # Json File (Example)
@@ -84,6 +84,8 @@ For instance, the following JSON file
         [2,3,4],
         [4,1]
 ]
+
+***Each Gromacs simulation requires ~20 minutes.Be careful to choose a concurrency degree that allows the workload to terminate its execution in two hourse***
 
 ```
 describes a workload composed of two pipelines. The first pipeline is composed of three stages whereas the second is composed of two stages. The first stage of the first pipeline runs two Gromacs simulation, the second stage runs 3 simulation, and so on...
