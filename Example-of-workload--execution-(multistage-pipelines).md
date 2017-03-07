@@ -85,7 +85,7 @@ For instance, the following JSON file
         [4,1]
 ]
 ```
-***Each Gromacs simulation requires ~20 minutes. Be careful to choose a concurrency degree that allows the workload to terminate its execution in two hours***
+***Each Gromacs simulation requires ~25 minutes. Be careful to choose a concurrency degree that allows the workload to terminate its execution in two hours. As rule of thumb, the number of CUs should not be more than four times the number of cores assuming that all the cores are used constantly.***
 
 
 describes a workload composed of two pipelines. The first pipeline is composed of three stages whereas the second is composed of two stages. The first stage of the first pipeline runs two Gromacs simulation, the second stage runs 3 simulation, and so on...
