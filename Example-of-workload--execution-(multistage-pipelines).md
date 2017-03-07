@@ -91,7 +91,7 @@ describes a workload composed of two pipelines. The first pipeline is composed o
 
 ## Run the example (with the virtualenv active)
 
-python example.py <workload json file> <# cores of the pilot>
+python example.py \<workload json file\> <# cores of the pilot>
 
 ## To know more about Radical Pilot:
 
