@@ -47,7 +47,10 @@ This tutorial aims to provide a 5 minute introduction to RADICAL-Pilot and its a
 
 # Run an example (Gromacs simulation)
 
-The example consider a single thread gromacs simulation as a CU. The number of CUs and the number of cores can be set by the user. If the user does not set the parameters, the script runs 128 CUs on 128 cores by default.
+The example considers a workload composed of single thread gromacs simulations. Gromacs simulations are distributed in pipelines composed of an arbitrary and possibly different number of stages. 
+Given a pipeline, a simulation belonging to the stage k cannot start before all the simulations of the stage (k-1) are completed.
+The number of cores and the structure of the workload is received as input.
+If the user does not set any input, the script runs the pipeline described in ``workload.json`` on 128 cores.
 
 ## Download of the example
 
@@ -70,6 +73,21 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
  
 
 ## Example
+
+## Workload description - JSON file
+
+The pipeline is specified through a json file that contains a matrix in which the item (i,j) describes the number of Gromacs simulation at the jth stage of the ith pipeline. 
+# Json File (Example)
+For instance, the following JSON file
+```
+[
+        [2,3,4],
+        [4,1]
+]
+
+```
+describes a workload composed of two pipelines. The first pipeline is composed of three stages whereas the second is composed of two stages. The first stage of the first pipeline runs two Gromacs simulation, the second stage runs 3 simulation, and so on...
+
 
 ## Run the example (with the virtualenv active)
 
