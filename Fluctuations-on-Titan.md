@@ -48,11 +48,11 @@ The plot depicts the execution time of "/bin/sleep 5" that have been executed on
 1. **Size pilot does not matter:** fluctuations having the same magnitude are observed for all pilot sizes.
 2. **Intra pilot vs Inter pilot:** Execution times within a pilot are compact whereas Execution time belonging to different pilots are very different among each other.
 3. **Pilot submission time:** it might have a role because of system’s status and DB utilization.
-4. **Error in measurement** 
+4. **Error in measurements** 
 
 # Next steps:
 
 1. Run being sleep with a common OpenMPI.
 2. Run Atlas workload and Molecular dynamics on RAM disk (to cut off the impact of shared filesystem).
-3. Rigorous validation of RP timestamp.
+3. Rigorous validation of RP timestamps.
 
