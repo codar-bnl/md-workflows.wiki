@@ -1,5 +1,5 @@
 # Atlas workload
-The following plots depicts three experimental campaigns that have been done two weeks from each other.
+The following plots depicts three experimental campaigns that have been computed in three different time intervals.
 Note that the data do not include any overhead from RP.
 All the instances of AthenaMP execute exactly the same simulation.
 
