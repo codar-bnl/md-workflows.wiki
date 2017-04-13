@@ -45,7 +45,7 @@ Note that the data do not include any overhead from RP.
  The second set of data  depicts the execution time of AthenaMP for simulation of the same 16 events (~20 minutes). AthenaMP instances have been sent for execution on TITAN by using Radical Pilot with different pilot sizes: 256,512,1024 and 2048. The number of CUs per pilot was always equal to five time the size of the pilot.
 Note that the data do not include any overhead from RP.
 
-![Sleep](https://github.com/codar-bnl/md-workflows/blob/master/misc/plots-fluc/sleep.gif)
+![Sleep](https://github.com/codar-bnl/md-workflows/blob/master/misc/plots-fluc/sleepFluc.gif)
 
 # Preliminary Conclusions:
 
