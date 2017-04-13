@@ -52,7 +52,7 @@ The plot depicts the execution time of "/bin/sleep 5" that have been executed on
 
 # Next steps:
 
-1. Run being sleep with a common OpenMPI.
+1. Run being sleep with a common OpenMPI (might help to isolate RP problems).
 2. Run Atlas workload and Molecular dynamics on RAM disk (to cut off the impact of shared filesystem).
 3. Rigorous validation of RP timestamps.
 
