@@ -43,12 +43,25 @@ The plot depicts the execution time of "/bin/sleep 5" that have been executed on
 
 ![Sleep](https://github.com/codar-bnl/md-workflows/blob/master/misc/plots-fluc/sleepFluc.gif)
 
+
+
+
+
+
+# Critical time
+
+The plot depicts the execution time of "/bin/sleep 5" that have been executed on pilot running on 32 nodes. The overall number of "/bin/sleep" was equal to 2560 (five executions per core). 
+
+![Time](https://github.com/codar-bnl/md-workflows/blob/master/misc/more-fluc/DevTimes.gif)
+
+
 # Preliminary Conclusions:
 
 1. **Size pilot does not matter:** fluctuations having the same magnitude are observed for all pilot sizes.
 2. **Intra pilot vs Inter pilot:** Execution times within a pilot are compact whereas Execution time belonging to different pilots are very different among each other.
 3. **Pilot submission time:** it might have a role because of system’s status and DB utilization.
 4. **Error in measurements** 
+
 
 # Next steps:
 
